@@ -1,15 +1,15 @@
 ### Digital Twin
 
-The folder contains digital twin code for Next.js framework and Apps Script code to send message or unanswered question to google sheet.
+This folder contains the Digital Twin code for the Next.js framework, along with Apps Script code to send messages or unanswered questions to a Google Sheet.
 
-`app/api/chat/route.ts` is an api for posting message to OpenAI model.
+`app/api/chat/route.ts` is an API route for posting messages to the OpenAI model.
 
-`app/components/digitalTwin.tsx` is components that calls the POST api and receives messages from the model.
-git l
-`data/` contains your Linkedin profile and summary of yourself that you use to seed your digital twin model.
+`app/components/digitalTwin.tsx` is a component that calls the `POST` API and receives messages from the model.
 
-`lib/` contains your chat tools, your system prompt with your professional data, and google sheet webhook. If you want to store the message left by user or unanswered question, there is also tool for it.
+`data/` contains your LinkedIn profile and a summary of yourself used to seed your Digital Twin model.
 
-`scripts/` contains to extract your pdf resume to plain text.
+`lib/` contains your chat tools, your system prompt with your professional data, and the Google Sheet webhook. It also includes a tool for storing messages left by users or unanswered questions.
 
-If you are using framework like Next.js, the `data/`, `/lib`, `scripts` will be on the same level as `app`, like in this folder.
+`scripts/` contains a script to extract your PDF resume into plain text.
+
+If you are using a framework like Next.js, the `data/`, `lib/`, and `scripts/` directories will sit at the same level as `app/`, just as they do in this folder.
